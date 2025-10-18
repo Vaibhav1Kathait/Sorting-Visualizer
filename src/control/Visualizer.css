@@ -1,0 +1,36 @@
+.array-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 350px;
+  width: 80%;
+  margin-top: 40px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px);
+  overflow-x: auto;
+}
+
+.bar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.array-bar {
+  width: 20px;
+  background-color: #38bdf8;
+  margin: 0 4px;
+  border-radius: 6px 6px 0 0;
+  transition: height 0.3s ease, background-color 0.3s ease;
+}
+
+.bar-value {
+  color: #f1f5f9;
+  font-size: 0.8rem;
+  margin-top: 5px;
+  text-align: center;
+  font-weight: 500;
+}
